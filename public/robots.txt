@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /$
+Disallow: /thankyou
+Disallow: /upgrade
+Disallow: /privacy
+Disallow: /terms
+Disallow: /refund
+Disallow: /contact
+Disallow: /styleguide
+Disallow: /_next/
